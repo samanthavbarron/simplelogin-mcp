@@ -1,3 +1,8 @@
+<!-- moved-to-tangled -->
+> [!IMPORTANT]
+> **This repository has moved to [tangled.org/samantha.wiki/simplelogin-mcp](https://tangled.org/samantha.wiki/simplelogin-mcp).**
+> This GitHub copy is archived and no longer updated.
+
 # simplelogin-mcp
 
 An HTTP [MCP](https://modelcontextprotocol.io) server exposing the alias
